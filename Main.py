@@ -12,3 +12,7 @@ def validarSession(n,p):
 validarSession("Masturba Sombras","ms-wilver")
 
 # hagame una funcion que sume dos numeroa 
+def sumar(a,b):
+    return a + b
+
+sumar(10,5)
