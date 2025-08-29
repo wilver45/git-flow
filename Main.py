@@ -10,3 +10,5 @@ def validarSession(n,p):
         return "error de sesion"
     
 validarSession("Masturba Sombras","ms-wilver")
+
+# hagame una funcion que sume dos numeroa 
