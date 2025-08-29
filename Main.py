@@ -1,0 +1,12 @@
+# crea una funcion que valide un nombre en la base de datos
+
+bdName = "Masturba Sombras"
+password= "ms-wilver"
+
+def validarSession(n,p):
+    if n == bdName and p == password:
+        return "sesion inicia con exito"
+    else:
+        return "error de sesion"
+    
+validarSession("Masturba Sombras","ms-wilver")
