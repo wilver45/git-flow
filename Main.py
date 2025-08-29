@@ -10,3 +10,9 @@ def validarSession(n,p):
         return "error de sesion"
     
 validarSession("Masturba Sombras","ms-wilver")
+
+# hagame una funcion que imprima 20 veces un numero
+def imprimir():
+    for i in range(1,20)+1:
+        print(i)
+imprimir()
